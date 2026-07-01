@@ -1,0 +1,4 @@
+email,password,status
+roytester@gmail.com,Roy1234,valid
+user@example.com,password123,invalid
+baibhav@example.com,password1235,invalid

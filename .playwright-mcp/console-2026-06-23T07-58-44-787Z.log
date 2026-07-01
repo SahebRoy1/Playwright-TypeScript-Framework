@@ -1,0 +1,2 @@
+[    2942ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ http://www.automationpractice.pl/favicon.ico:0
+[    4816ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0

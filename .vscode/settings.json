@@ -1,0 +1,33 @@
+{
+    "editor.fontFamily": "Consolas, 'Courier New', monospace, TimesNewRoman",
+    "editor.fontSize": 12,
+    "editor.fontVariations": false,
+    "editor.fontWeight": "normal",
+    "workbench.activityBar.autoHide": true,
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.iconClickBehavior": "focus",
+    "workbench.activityBar.location": "top",
+    "workbench.colorCustomizations": {
+        "[Dark Modern]": { }
+    },
+    "window.autoDetectColorScheme": true,
+    "window.closeWhenEmpty": true,
+    "window.density.editorTabHeight": "compact",
+    "editor.allowVariableFontsInAccessibilityMode": false,
+    "files.autoSave": "afterDelay",
+    "editor.tabSize": 3,
+    "workbench.iconTheme": "vs-seti",
+    "workbench.preferredDarkColorTheme": "Dark Modern",
+    "workbench.preferredHighContrastColorTheme": "Dark Modern",
+    "workbench.preferredHighContrastLightColorTheme": "Dark Modern",
+    "workbench.preferredLightColorTheme": "Dark 2026",
+    "workbench.sideBar.location": "left",
+    "workbench.statusBar.visible": false,
+    "workbench.view.alwaysShowHeaderActions": false,
+    "breadcrumbs.enabled": false,
+    "workbench.editor.alwaysShowEditorActions": true,
+    "workbench.editor.autoLockGroups": {
+        "workbench.editor.chatSession": true
+    },
+    "workbench.settings.alwaysShowAdvancedSettings": true
+}
